@@ -1,0 +1,8 @@
+{
+  "version": "1.2.1",
+  "minShell": 1,
+  "payload": "payload.bin",
+  "sha256": "06c0569b1c750f183a989dec815c66f4e7faa52c0e76679595c73348c6e54ad9",
+  "size": 71529,
+  "notes": "Test update: shows a green badge in the corner"
+}
